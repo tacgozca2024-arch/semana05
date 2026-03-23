@@ -1,0 +1,223 @@
+/*header*/
+body {
+    margin: 0;
+    font-family: "Raleway", sans-serif;
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+.contenedor{
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 span {
+    color: #037bc0;
+}
+
+
+.nav-principal-navegacion ul {
+    display: flex;
+    justify-content: space-between;
+   /* gap: 31px;*/
+    list-style: none;
+    padding: 0;
+}
+
+.nav-principal-navegacion a:hover {
+    color: #037bc0;
+}
+/*fin de header*/
+
+
+
+/* MAIN */
+main {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+ 
+main h2 {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+ 
+.Formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+ 
+/* FIELDSET */
+.Formulario fieldset {
+    border: 1px solid #000;
+    padding: 20px 12px 10px 12px; 
+}
+
+/* LEGEND */
+.Formulario legend {
+    display: block;            
+    width: 80%;                
+    margin: 0 auto 20px auto;  
+    
+    background-color: #005485;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* CONTENIDO */
+.Formulario fieldset > div {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 20px;
+}
+ 
+.Formulario label {
+    font-size: 0.9rem;
+    color: #333;
+}
+ 
+.Formulario input[type="text"],
+.Formulario input[type="email"],
+.Formulario input[type="tel"],
+.Formulario input[list] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 6px 4px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.9rem;
+    color: #555;
+    outline: none;
+    background: transparent;
+}
+ 
+.Formulario textarea {
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 8px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.9rem;
+    resize: vertical;
+    outline: none;
+}
+ 
+.Formulario fieldset > div:has(textarea) {
+    align-items: flex-start;
+    padding-top: 10px;
+}
+ 
+.Formulario select {
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 6px;
+    border-radius: 3px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    outline: none;
+}
+ 
+.campo {
+    display: grid;
+    grid-template-columns: 140px auto;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 20px;
+    clear: both;
+}
+ 
+.campo:last-child {
+    padding-bottom: 20px;
+}
+ 
+.campo input[type="radio"] {
+    cursor: pointer;
+}
+ 
+.Formulario .btn {
+    align-self: flex-start;
+}
+
+
+/* BOTÓN GLOBAL */
+.btn {
+    display: inline-block;
+    background-color: #8cbc00;
+    color: #fff;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-align: center;
+}
+ 
+.btn:hover {
+    transition: 0.5s;
+    background-color: #7ba301;
+}
+
+
+/*footer*/
+
+.site-footer {
+    background-color: #fff;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+.site-footer h3 {
+    font-family: "Playfair Display", serif;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+    
+}
+
+.site-footer nav a {
+    display: block;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.site-footer p {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+/*fin de footer*/
